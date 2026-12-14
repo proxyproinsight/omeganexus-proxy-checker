@@ -73,6 +73,11 @@ One row per proxy follows, then its reasons indented underneath, then a geo line
 
 `--json` prints an object with `checked_at`, `your_ip` and `results`. Each result carries `proxy`, `scheme`, `alive`, `latency_ms`, `anonymity`, `https_tunnel`, `tls_verified`, `tls_interception`, `exit_ip`, `geo`, `error`, `grade` and `reasons`, plus `leak_headers` when the anonymity check ran.
 
+
+## Need a fresh list?
+
+This checker grades proxies you already have; it does not supply them, and it needs no account or key. If you need a fresh list to grade, [OmegaNexus Fresh Proxy Feed](https://rapidapi.com/proxyproinsight/api/omeganexus-fresh-proxy-feed) on RapidAPI is the companion feed: the BASIC plan is free, PRO is $12 and ULTRA is $29. Get a list there, then grade it here before you trust it — a feed is a source, not a guarantee.
+
 ## Options
 
 | Flag | Default | Meaning |
