@@ -14,7 +14,7 @@ description: >
 # OmegaNexus Proxy Checker
 
 You check proxies by running the bundled script
-`scripts/check_proxies.py` on the user's own machine. Everything happens
+`check_proxies.py` on the user's own machine. Everything happens
 locally: the script connects to each proxy directly and, through it, to
 two well-known public test endpoints (`httpbin.org/headers` for anonymity
 headers and `api.ipify.org` for the exit IP, over a tunnel with TLS
@@ -31,8 +31,8 @@ ours involved.
    install:
 
    ```bash
-   python3 scripts/check_proxies.py 203.0.113.10:8080 socks5://198.51.100.23:1080
-   python3 scripts/check_proxies.py --file proxies.txt --json
+   python3 check_proxies.py 203.0.113.10:8080 socks5://198.51.100.23:1080
+   python3 check_proxies.py --file proxies.txt --json
    ```
 
    Useful flags: `--json` for machine-readable output, `--timeout 6` to
